@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1056883009868",
+    "project_id": "birdapp-damn",
+    "storage_bucket": "birdapp-damn.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056883009868:android:bc42f095da66bb04d287e9",
+        "android_client_info": {
+          "package_name": "com.example.birdapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrdyxedsQlsPzAZWlZhM19c9i9R1VafN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
